@@ -9,8 +9,8 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
-Name: Dineesh A  
-Reg no: 26015651
+Name: Seshan B
+Reg no: 26011453
 
 ```python
 a = 16
