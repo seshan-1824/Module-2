@@ -12,7 +12,7 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 Name: Seshan B
-Reg no: 260111453
+Reg no: 26011453
 
 ```python
 def result(a, b):
